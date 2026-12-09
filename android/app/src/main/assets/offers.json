@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T13:25:22.938Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T01:57:25.029Z",
   "brands": [
     {
       "id": "dominos",
       "name": "Domino's",
       "match": "domino",
       "website": "https://pizzaonline.dominos.co.in/",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "source": "https://www.dominos.co.in/offers",
       "offers": [
         {
           "title": "…everyday value offer of 2 pizzas starting at just ₹99 (regular size) and ₹199 (medium size) each.",
@@ -16,9 +16,8 @@
           "code": ""
         }
       ],
-      "date": "2026-12-08",
-      "source": "https://www.dominos.co.in/offers",
-      "error": "HTTP 403"
+      "date": "2026-12-09",
+      "stale": false
     },
     {
       "id": "pizzahut",
@@ -104,7 +103,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "stale": false
     },
     {
@@ -171,7 +170,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "stale": false
     },
     {
@@ -182,7 +181,7 @@
       "ok": false,
       "stale": false,
       "offers": [],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "error": "no offers found on page"
     },
     {
@@ -214,7 +213,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "stale": false
     }
   ]
