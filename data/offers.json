@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T13:41:37.400Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T18:41:53.539Z",
   "brands": [
     {
       "id": "dominos",
@@ -16,7 +16,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "stale": false
     },
     {
@@ -103,7 +103,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "stale": false
     },
     {
@@ -165,7 +165,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "stale": false
     },
     {
@@ -176,7 +176,7 @@
       "ok": false,
       "stale": false,
       "offers": [],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "error": "no offers found on page"
     },
     {
@@ -208,7 +208,7 @@
           "code": ""
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "stale": false
     }
   ]
