@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:40:09.519Z",
+  "generatedAt": "2026-12-24T13:41:37.400Z",
   "brands": [
     {
       "id": "dominos",
@@ -114,11 +114,6 @@
       "ok": true,
       "source": "https://www.lapinozpizza.in/offers",
       "offers": [
-        {
-          "title": "Get 50% OFF on Exotic & Specialty Pizzas Only Valid on Exotic & Specialty Pizzas – Regular, Medium & Large Read more",
-          "description": "",
-          "code": "SAVE50"
-        },
         {
           "title": "Get Flat Discount of Rs.200 on Minimum Billing of Rs.999.",
           "description": "Cannot be clubbed with any other offers. Not Valid on BOGO, Classic maniacs pizza , Beverages and Combos Read more",
