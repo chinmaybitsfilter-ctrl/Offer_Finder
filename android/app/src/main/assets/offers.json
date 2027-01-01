@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T19:48:15.677Z",
+  "generatedAt": "2027-01-01T07:33:59.481Z",
   "brands": [
     {
       "id": "dominos",
@@ -188,8 +188,23 @@
       "source": "https://www.mojopizza.in/offers",
       "offers": [
         {
-          "title": "Home Offers EatClub Free Pizza Account",
-          "description": "NO OFFERS TO SHOW!",
+          "title": "Flat 50% OFF upto ₹150 on first order",
+          "description": "For New Users.",
+          "code": "PIZZA150"
+        },
+        {
+          "title": "Get Free Chocolava Cake",
+          "description": "For All Users.",
+          "code": "FREEDELIGHT"
+        },
+        {
+          "title": "For New Users Flat 50% OFF upto ₹150 on first order PIZZA150",
+          "description": "",
+          "code": ""
+        },
+        {
+          "title": "Free Pizza",
+          "description": "",
           "code": ""
         }
       ],
